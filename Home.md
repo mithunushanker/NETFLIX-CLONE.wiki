@@ -1,3 +1,5 @@
+
+***
 # MITFLIX
   Want make this project yours follow the steps
 
@@ -10,10 +12,17 @@
 # step 3
   run the following commands in root directory of your react app
 `npm install firebase@8.3.1 --save`
+
+***
+
 `npm i react-firebase-hooks`
+***
 `npm install @material-ui/core`
+***
 `npm install @material-ui/icons`
+***
 `npm install --save react-router-dom`
+***
 `npm install -g firebase-tools`
 #step 4
  Create a project in firebase
@@ -38,3 +47,5 @@
        
 
  
+
+***
